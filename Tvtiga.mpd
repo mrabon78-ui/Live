@@ -11,7 +11,7 @@
      timeShiftBufferDepth="PT60.0S" 
      suggestedPresentationDelay="PT4.0S">
 
-    <BaseURL>https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(TV3)/master.mpd?hdntl=st=1790581044~exp=1790671044~acl=/Content/DASH/Live/channel(TV3)/*~id=uaxrx3ryL_G7iSUtbMu2WQ5FHl6XhJMtXohOxb5mXdE~hmac=e97479ce180ebf055719191eb70cb7cef97fcd45f3aa893a6e5fc0e2c771eb38</BaseURL>
+    <BaseURL>https://unifi-live2.secureswiftcontent.com/Content/DASH/Live/channel(TV3)/</BaseURL>
 
     <Period start="PT0S" id="1">
         <AdaptationSet mimeType="video/mp4" 
