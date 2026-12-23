@@ -1,71 +1,42 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" 
-     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
-     xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 DASH-MPD.xsd"
-     profiles="urn:mpeg:dash:profile:isoff-live:2011" 
-     type="dynamic" 
-     availabilityStartTime="2025-11-24T10:15:18Z" 
-     minimumUpdatePeriod="PT4.0S" 
-     minBufferTime="PT4.0S" 
-     publishTime="2025-12-29T13:34:54.867Z" 
-     timeShiftBufferDepth="PT60.0S" 
-     suggestedPresentationDelay="PT4.0S">
-
-    <BaseURL>https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(TV3)/master.mpd?hdntl=st=1797955155~exp=1798045155~acl=/Content/DASH/Live/channel(TV3)/*~id=feeywxgMAObNR5wIftrBt2PkP0I4nspAy0b2-z_bEQ8S~hmac=ae1ec09be6f39181dc0d211e2bf4fbb9cfe03cce97be9a540df8eb4a69ece855</BaseURL>
-
-    <Period start="PT0S" id="1">
-        <AdaptationSet mimeType="video/mp4" 
-                       startWithSAP="1" 
-                       segmentAlignment="true" 
-                       par="16:9" 
-                       contentType="video">
-            
-            <SegmentTemplate timescale="10000000" 
-                             presentationTimeOffset="0" 
-                             media="$RepresentationID$_Segment-$Time$.m4v" 
-                             initialization="$RepresentationID$_init.m4i">
-                <SegmentTimeline>
-                    <S t="30359289682555" d="40000000" r="14" />
-                </SegmentTimeline>
-            </SegmentTemplate>
-
-            <Representation id="1763979305893item-01item" bandwidth="500000" width="480" height="270" frameRate="25" codecs="avc1.428016" scanType="progressive" sar="1:1" />
-            <Representation id="1763979305893item-02item" bandwidth="1000000" width="640" height="360" frameRate="25" codecs="avc1.4d4020" scanType="progressive" sar="1:1" />
-            <Representation id="1763979305893item-03item" bandwidth="2000000" width="960" height="540" frameRate="25" codecs="avc1.4d4029" scanType="progressive" sar="1:1" />
-            <Representation id="1763979305893item-04item" bandwidth="3000000" width="1280" height="720" frameRate="25" codecs="avc1.640029" scanType="progressive" sar="1:1" />
-            <Representation id="1763979305893item-05item" bandwidth="4000000" width="1920" height="1080" frameRate="25" codecs="avc1.64002a" scanType="progressive" sar="1:1" />
-        </AdaptationSet>
-
-        <AdaptationSet mimeType="audio/mp4" 
-                       startWithSAP="1" 
-                       lang="may" 
-                       segmentAlignment="true" 
-                       contentType="audio">
-            
-            <SegmentTemplate timescale="10000000" 
-                             presentationTimeOffset="0" 
-                             media="$RepresentationID$_Segment-$Time$.m4a" 
-                             initialization="$RepresentationID$_init.m4i">
-                <SegmentTimeline>
-                    <S t="30359289908777" d="40106667" />
-                    <S t="30359330015444" d="39680000" />
-                    <S t="30359369695444" d="40106667" />
-                    <S t="30359409802111" d="40106666" />
-                    <S t="30359449908777" d="40106667" />
-                    <S t="30359490015444" d="39680000" />
-                    <S t="30359529695444" d="40106667" />
-                    <S t="30359569802111" d="40106666" />
-                    <S t="30359609908777" d="40106667" />
-                    <S t="30359650015444" d="39680000" />
-                    <S t="30359689695444" d="40106667" />
-                    <S t="30359729802111" d="40106666" />
-                    <S t="30359769908777" d="40106667" />
-                    <S t="30359810015444" d="39680000" />
-                    <S t="30359849695444" d="40106667" />
-                </SegmentTimeline>
-            </SegmentTemplate>
-            
-            <Representation id="1763979305893item-06item" bandwidth="64000" audioSamplingRate="48000" codecs="mp4a.40.2" />
-        </AdaptationSet>
-    </Period>
+<?xml version="1.0" encoding="UTF-8"?>
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:cenc="urn:mpeg:cenc:2013" xmlns:mspr="urn:microsoft:playready" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" profiles="urn:mpeg:dash:profile:isoff-live:2011" type="dynamic" availabilityStartTime="2026-04-16T09:33:12Z" minimumUpdatePeriod="PT4.0S" minBufferTime="PT4.0S" publishTime="2026-12-23T05:17:41.687Z" timeShiftBufferDepth="PT60.0S" suggestedPresentationDelay="PT4.0S" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 DASH-MPD.xsd"><BaseURL>https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(TV3)/?hdntl=st=1797955155~exp=1798045155~acl=/Content/DASH/Live/channel(TV3)/*~id=feeywxgMAObNR5wIftrBt2PkP0I4nspAy0b2-z_bEQ8S~hmac=ae1ec09be6f39181dc0d211e2bf4fbb9cfe03cce97be9a540df8eb4a69ece855</BaseURL>
+<Location>https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(TV3)/master.mpd?hdntl=st=1797955155~exp=1798045155~acl=/Content/DASH/Live/channel(TV3)/*~id=feeywxgMAObNR5wIftrBt2PkP0I4nspAy0b2-z_bEQ8S~hmac=ae1ec09be6f39181dc0d211e2bf4fbb9cfe03cce97be9a540df8eb4a69ece855</Location>
+	<Period start="PT0S" id="1">
+		<AdaptationSet mimeType="video/mp4" startWithSAP="1" segmentAlignment="true" par="16:9">
+			<ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="00000108-ce43-641a-061a-44fb9d95d986"/>
+			<ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" cenc:default_KID="00000108-ce43-641a-061a-44fb9d95d986"/>
+			<ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed" cenc:default_KID="00000108-ce43-641a-061a-44fb9d95d986"/>
+			<SegmentTemplate timescale="10000000" presentationTimeOffset="0" media="$RepresentationID$_Segment-$Time$.m4v?hdntl=st=1797955155~exp=1798045155~acl=/Content/DASH/Live/channel(TV3)/*~id=feeywxgMAObNR5wIftrBt2PkP0I4nspAy0b2-z_bEQ8S~hmac=ae1ec09be6f39181dc0d211e2bf4fbb9cfe03cce97be9a540df8eb4a69ece855" initialization="$RepresentationID$_init.m4i?hdntl=st=1797955155~exp=1798045155~acl=/Content/DASH/Live/channel(TV3)/*~id=feeywxgMAObNR5wIftrBt2PkP0I4nspAy0b2-z_bEQ8S~hmac=ae1ec09be6f39181dc0d211e2bf4fbb9cfe03cce97be9a540df8eb4a69ece855">
+				<SegmentTimeline>
+					<S t="216710219986500" d="40000000" r="14"/>
+				</SegmentTimeline>
+			</SegmentTemplate>
+			<Representation width="480" height="270" frameRate="25" codecs="avc1.428016" scanType="progressive" sar="1:1" id="1776331979686item-01item" bandwidth="500000"/>
+			<Representation width="640" height="360" frameRate="25" codecs="avc1.4d4020" scanType="progressive" sar="1:1" id="1776331979686item-02item" bandwidth="1000000"/>
+			<Representation width="960" height="540" frameRate="25" codecs="avc1.4d4029" scanType="progressive" sar="1:1" id="1776331979686item-03item" bandwidth="2000000"/>
+			<Representation width="1280" height="720" frameRate="25" codecs="avc1.640029" scanType="progressive" sar="1:1" id="1776331979686item-04item" bandwidth="3000000"/>
+			<Representation width="1920" height="1080" frameRate="25" codecs="avc1.64002a" scanType="progressive" sar="1:1" id="1776331979686item-05item" bandwidth="4000000"/>
+		</AdaptationSet>
+		<AdaptationSet mimeType="audio/mp4" startWithSAP="1" lang="may" segmentAlignment="true">
+			<ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc" cenc:default_KID="00000108-ce43-641a-061a-44fb9d95d986"/>
+			<ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" cenc:default_KID="00000108-ce43-641a-061a-44fb9d95d986"/>
+			<ContentProtection schemeIdUri="urn:uuid:edef8ba9-79d6-4ace-a3c8-27dcd51d21ed" cenc:default_KID="00000108-ce43-641a-061a-44fb9d95d986"/>
+			<SegmentTemplate timescale="10000000" presentationTimeOffset="0" media="$RepresentationID$_Segment-$Time$.m4a?hdntl=st=1797955155~exp=1798045155~acl=/Content/DASH/Live/channel(TV3)/*~id=feeywxgMAObNR5wIftrBt2PkP0I4nspAy0b2-z_bEQ8S~hmac=ae1ec09be6f39181dc0d211e2bf4fbb9cfe03cce97be9a540df8eb4a69ece855" initialization="$RepresentationID$_init.m4i?hdntl=st=1797955155~exp=1798045155~acl=/Content/DASH/Live/channel(TV3)/*~id=feeywxgMAObNR5wIftrBt2PkP0I4nspAy0b2-z_bEQ8S~hmac=ae1ec09be6f39181dc0d211e2bf4fbb9cfe03cce97be9a540df8eb4a69ece855">
+				<SegmentTimeline>
+					<S t="216710220159388" d="40106667" r="1"/>
+					<S t="216710300372722" d="39680000"/>
+					<S t="216710340052722" d="40106666"/>
+					<S t="216710380159388" d="40106667" r="1"/>
+					<S t="216710460372722" d="39680000"/>
+					<S t="216710500052722" d="40106666"/>
+					<S t="216710540159388" d="40106667" r="1"/>
+					<S t="216710620372722" d="39680000"/>
+					<S t="216710660052722" d="40106666"/>
+					<S t="216710700159388" d="40106667" r="1"/>
+					<S t="216710780372722" d="39680000"/>
+				</SegmentTimeline>
+			</SegmentTemplate>
+			<Representation audioSamplingRate="48000" codecs="mp4a.40.5" id="1776331979686item-06item" bandwidth="64000"/>
+		</AdaptationSet>
+	</Period>
 </MPD>
